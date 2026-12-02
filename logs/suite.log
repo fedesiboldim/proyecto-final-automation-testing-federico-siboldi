@@ -1,0 +1,31 @@
+2026-12-02 12:18:19 [INFO] suite_qa - Iniciando test: test_login_exitoso
+2026-12-02 12:18:31 [INFO] suite_qa - Finalizado test: test_login_exitoso
+2026-12-02 12:18:31 [INFO] suite_qa - Iniciando test: test_login_invalido[caso0]
+2026-12-02 12:18:36 [INFO] suite_qa - Finalizado test: test_login_invalido[caso0]
+2026-12-02 12:18:36 [INFO] suite_qa - Iniciando test: test_login_invalido[caso1]
+2026-12-02 12:18:41 [INFO] suite_qa - Finalizado test: test_login_invalido[caso1]
+2026-12-02 12:18:41 [INFO] suite_qa - Iniciando test: test_catalogo_productos
+2026-12-02 12:18:45 [INFO] suite_qa - Finalizado test: test_catalogo_productos
+2026-12-02 12:18:45 [INFO] suite_qa - Iniciando test: test_interaccion_carrito
+2026-12-02 12:18:50 [INFO] suite_qa - Finalizado test: test_interaccion_carrito
+2026-12-02 12:18:50 [INFO] suite_qa - Iniciando test: test_flujo_compra_completo
+2026-12-02 12:19:04 [ERROR] suite_qa - Fallo en el test: test_flujo_compra_completo
+2026-12-02 12:19:04 [INFO] suite_qa - Captura guardada en: C:\Users\dai_i\pre-entrega-automation-testing-federico-siboldi\reports\screens\test_flujo_compra_completo_20261202_121904.png
+2026-12-02 12:19:06 [INFO] suite_qa - Finalizado test: test_flujo_compra_completo
+2026-12-02 12:21:56 [INFO] suite_qa - Iniciando test: test_flujo_compra_completo
+2026-12-02 12:22:01 [INFO] suite_qa - Finalizado test: test_flujo_compra_completo
+2026-12-02 12:24:59 [INFO] api_qa - Ejecutando GET /users
+2026-12-02 12:25:00 [INFO] api_qa - Ejecutando POST /posts
+2026-12-02 12:25:00 [INFO] api_qa - Ejecutando DELETE /posts/1
+2026-12-02 12:25:02 [INFO] suite_qa - Iniciando test: test_login_exitoso
+2026-12-02 12:25:07 [INFO] suite_qa - Finalizado test: test_login_exitoso
+2026-12-02 12:25:07 [INFO] suite_qa - Iniciando test: test_login_invalido[caso0]
+2026-12-02 12:25:11 [INFO] suite_qa - Finalizado test: test_login_invalido[caso0]
+2026-12-02 12:25:11 [INFO] suite_qa - Iniciando test: test_login_invalido[caso1]
+2026-12-02 12:25:16 [INFO] suite_qa - Finalizado test: test_login_invalido[caso1]
+2026-12-02 12:25:16 [INFO] suite_qa - Iniciando test: test_catalogo_productos
+2026-12-02 12:25:21 [INFO] suite_qa - Finalizado test: test_catalogo_productos
+2026-12-02 12:25:21 [INFO] suite_qa - Iniciando test: test_interaccion_carrito
+2026-12-02 12:25:25 [INFO] suite_qa - Finalizado test: test_interaccion_carrito
+2026-12-02 12:25:25 [INFO] suite_qa - Iniciando test: test_flujo_compra_completo
+2026-12-02 12:25:31 [INFO] suite_qa - Finalizado test: test_flujo_compra_completo

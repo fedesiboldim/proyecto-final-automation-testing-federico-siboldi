@@ -1,0 +1,23 @@
+{
+  "login_valido": {
+    "usuario": "standard_user",
+    "password": "secret_sauce"
+  },
+  "logins_invalidos": [
+    {
+      "usuario": "locked_out_user",
+      "password": "secret_sauce",
+      "mensaje_esperado": "Sorry, this user has been locked out"
+    },
+    {
+      "usuario": "usuario_inexistente",
+      "password": "clave_mal",
+      "mensaje_esperado": "Username and password do not match"
+    }
+  ],
+  "checkout": {
+    "nombre": "Federico",
+    "apellido": "Siboldi",
+    "codigo_postal": "1846"
+  }
+}
