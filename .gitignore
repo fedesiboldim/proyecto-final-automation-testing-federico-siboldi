@@ -1,3 +1,9 @@
 venv/
 _pycache_/
 .pytest_cache/
+
+__pycache__/
+*.pyc
+
+__pycache__/
+*.pyc
